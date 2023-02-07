@@ -13,7 +13,7 @@ Chúng tôi đã loại bỏ một số công cụ nhàm chán của **Minecraft
 
 Chúng tôi quyết định thay đổi một số công thức chế tạo để người chơi phải thu thập thêm tài nguyên để chế tạo một số thứ cơ bản. Bạn sẽ thấy trong cuốn sách công thức của mình sẽ có một số thay đổi.
 
-## **Khát, Dinh Dưỡng, Mệt Mỏi** ![](https://camo.githubusercontent.com/b6532cc42b09cbd3e581c60a1b6bdaf6f9fdc2fa42c6c2076b1fdd77b56dab0a/68747470733a2f2f692e696d6775722e636f6d2f7a516837464c442e706e67)
+## **KHÁT, DINH DƯỠNG, MỆT MỔI** ![](https://camo.githubusercontent.com/b6532cc42b09cbd3e581c60a1b6bdaf6f9fdc2fa42c6c2076b1fdd77b56dab0a/68747470733a2f2f692e696d6775722e636f6d2f7a516837464c442e706e67)
 
 
 Có vẻ như quá dễ dàng phá đảo Minecraft phải không? Chúng tôi đã thêm [Khát](https://github.com/skypixel-development/SurvivalPlus/wiki/Hydration#thirst), [Dinh Dưỡng](https://github.com/skypixel-development/SurvivalPlus/wiki/Food-&-Farming#food-diversity), and [Mệt Mỏi](https://github.com/skypixel-development/SurvivalPlus/wiki/Energy). Bạn sẽ cần uống nước, ăn nhiều loại thực phẩm và ngủ đủ giấc để giữ sức khỏe.

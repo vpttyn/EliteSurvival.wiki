@@ -21,53 +21,53 @@ Có vẻ như quá dễ dàng phá đảo Minecraft phải không? Chúng tôi �
 ## **SHARED WORKBENCH** ![](https://camo.githubusercontent.com/8474bc0a399f1c584e35205794ae893e863b8ed2c344b6c94a6b2593f9b8eeb7/68747470733a2f2f692e696d6775722e636f6d2f734536523746572e706e67)
 
 
-**NOTE:**
-  * This is classified as an experimental feature, disabled by default as it's experiencing issues. Please use at your own risk.
+**GHI CHÚ:**
+  * Đây được phân loại là một tính năng thử nghiệm, sẽ dựa vào phản ánh người chơi để tắt
 
-When a player is using a workbench, another player can access the same workbench and share the crafting.
-  * Pro: Craft something fast without having to pass materials between players.
-  * Con: Others can steal your stuff when you're crafting. Challenging gameplay in Hunger Games or UHC.
+Khi một người chơi đang sử dụng bàn làm việc, một người chơi khác có thể truy cập vào cùng một bàn làm việc và chia sẻ công việc chế tạo.
+  * Lợi thế: Chế tạo thứ gì đó nhanh chóng mà không cần phải chuyền vật liệu giữa những người chơi.
+  * Nhược điểm: Người khác có thể ăn cắp đồ của bạn khi bạn đang chế tạo.
 
-## **BOW LOADING** ![](https://camo.githubusercontent.com/1d5cece84830c3d1e05d7a5917d805376aa7eef3438fe4d9a98d6f2aa4427980/68747470733a2f2f692e696d6775722e636f6d2f797476434665532e706e67)
-
-
-You will need to have arrows in your off-hand to shoot a bow and load a crossbow.
+## **CƠ CHẾ CUNG MỚI** ![](https://camo.githubusercontent.com/1d5cece84830c3d1e05d7a5917d805376aa7eef3438fe4d9a98d6f2aa4427980/68747470733a2f2f692e696d6775722e636f6d2f797476434665532e706e67)
 
 
-## **ARMOR WEIGHTS**
+Bạn sẽ cần phải có mũi tên trong tay phải để bắn cung và nạp nỏ.
+
+
+## **TRỌNG LƯỢNG GIÁP**
 
 
 ![](https://camo.githubusercontent.com/484364a14b0eb996d994b6eacb1af581618085534876a1416b24c0faee69c977/68747470733a2f2f692e696d6775722e636f6d2f535764434376502e706e67)
 
-### **LIGHT ARMORS**
-  * **Material**: Leather (Reinforced Leather)
-  * Movement speed is normal
+### **GIÁP NHẸ**
+  * **Material**: Da(Reinforced Leather)
+  * Tốc độ di chuyển bình thường
 
 ![](https://camo.githubusercontent.com/c7162cbfa04181473e6404cb09239f539621065f6bbbad108d2d7ae1fdc20422/68747470733a2f2f692e696d6775722e636f6d2f4956754a6374392e706e67)
 
-### **HEAVY ARMORS**
+### **GIÁP NẶNG**
   * **Material:** Metalic (Iron and Diamond)
-  * Have minor movement speed suppression when worn
-    * Helmet/Boots: **-2% Movement Speed**
-    * Chestplate/Leggings: **-3% Movement Speed**
+  * Có sự giảm tốc độ di chuyển nhỏ khi đeo
+    * Mũ/Ủng: **-2% Tốc độ Di chuyển**
+    * Giáp ngực/Quần cạp: **-3% tốc độ di chuyển**
 
 
 ## **CHAIRS**
 
 
-Oh so you wanna sit down? Cool, we got that. Create Chairs by these 2 components:
+Bạn muốn làm một cái ghế để đỡ mỏi chân?
 
 **Chair Base** ![](https://camo.githubusercontent.com/58efc98ff16d3e56abbbb566b27a20d3d64a2a69c1022a518b84da4ad1043d19/68747470733a2f2f692e696d6775722e636f6d2f4f6e39583033612e706e67)
 
-Add a base for the chair with air stair block, maximum chair length is 2 (configurable in settings).
+chiều dài ghế tối đa là 2.
 
 **Chair Sides** ![](https://camo.githubusercontent.com/210ada214439ebf8f73d0f419af15b2de8d8eae149927497608484c7c820e177/68747470733a2f2f692e696d6775722e636f6d2f72474476436a6b2e706e67)
 
-Add 2 sides with either signs, trap doors, paintings or item frames.
+Thêm 2 mặt bằng biển báo, cửa bẫy, tranh hoặc khung vật phẩm.
 
-And...Voila, you have a chair.
-Right-click on the chair when close to it to sit down.
-Sneak to dismount from the chair.
+Và...Thì đấy, bạn có một cái ghế.
+Nhấp chuột phải vào ghế khi ở gần nó để ngồi xuống.
+Lẻn xuống khỏi ghế.
 
 
 ## **SNOW BLOCKS & LAYERS**

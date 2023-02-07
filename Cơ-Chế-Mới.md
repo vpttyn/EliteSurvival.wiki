@@ -11,12 +11,12 @@ Chúng tôi đã loại bỏ một số công cụ nhàm chán của **Minecraft
 ## **CUSTOM RECIPES** ![](https://camo.githubusercontent.com/392b8103de88c57c3e1afc68be9843823c223eecb66f4c885769881aeb22ea42/68747470733a2f2f692e696d6775722e636f6d2f713645656156662e706e67)
 
 
-We decided to change up some of the vanilla recipes so the player is required to gather more resources to craft some basic things. You will see in your recipe book some of the changes.
+Chúng tôi quyết định thay đổi một số công thức chế tạo để người chơi phải thu thập thêm tài nguyên để chế tạo một số thứ cơ bản. Bạn sẽ thấy trong cuốn sách công thức của mình sẽ có một số thay đổi.
 
-## **THIRST, NUTRIENTS & FATIGUE** ![](https://camo.githubusercontent.com/b6532cc42b09cbd3e581c60a1b6bdaf6f9fdc2fa42c6c2076b1fdd77b56dab0a/68747470733a2f2f692e696d6775722e636f6d2f7a516837464c442e706e67)
+## **Khát, Dinh Dưỡng, Mệt Mỏi** ![](https://camo.githubusercontent.com/b6532cc42b09cbd3e581c60a1b6bdaf6f9fdc2fa42c6c2076b1fdd77b56dab0a/68747470733a2f2f692e696d6775722e636f6d2f7a516837464c442e706e67)
 
 
-It always seems too easy to stay alive in Minecraft right? You just have to eat and blamo, you are healed. We added [thirst](https://github.com/skypixel-development/SurvivalPlus/wiki/Hydration#thirst), [nutrients](https://github.com/skypixel-development/SurvivalPlus/wiki/Food-&-Farming#food-diversity), and [fatigue](https://github.com/skypixel-development/SurvivalPlus/wiki/Energy). You will need to drink water, eat a variety of foods and sleep enough to stay healthy.
+Có vẻ như quá dễ dàng phá đảo Minecraft phải không? Chúng tôi đã thêm [Khát](https://github.com/skypixel-development/SurvivalPlus/wiki/Hydration#thirst), [Dinh Dưỡng](https://github.com/skypixel-development/SurvivalPlus/wiki/Food-&-Farming#food-diversity), and [Mệt Mỏi](https://github.com/skypixel-development/SurvivalPlus/wiki/Energy). Bạn sẽ cần uống nước, ăn nhiều loại thực phẩm và ngủ đủ giấc để giữ sức khỏe.
 
 ## **SHARED WORKBENCH** ![](https://camo.githubusercontent.com/8474bc0a399f1c584e35205794ae893e863b8ed2c344b6c94a6b2593f9b8eeb7/68747470733a2f2f692e696d6775722e636f6d2f734536523746572e706e67)
 

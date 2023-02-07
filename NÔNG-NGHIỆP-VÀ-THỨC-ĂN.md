@@ -62,7 +62,7 @@ Hãy nhớ, ăn uống lành mạnh!
 
 ## **THU HOẠCH**
 
-Bạn sẽ cần sử dụng liềm để thu hoạch trái cây và rau quả trong khu vườn của mình. Khi bạn dùng liềm đá ![](https://camo.githubusercontent.com/79953b2d32af76f8c2a123009aa24524ef338b9c1b77d029264a4658d063edc8/68747470733a2f2f692e696d6775722e636f6d2f39716e575530712e706e67) you will notice there's a chance that the plants won't drop any food. You can use an iron sickle ![](https://camo.githubusercontent.com/1b776279d675bd9f941c7503239f4d598f1117f243e986d9e4ce93a16fc85c10/68747470733a2f2f692e696d6775722e636f6d2f315a6a676f4a482e706e67) which will have a higher chance of dropping more food.
+Bạn sẽ cần sử dụng liềm để thu hoạch trái cây và rau quả trong khu vườn của mình. Khi bạn dùng liềm đá ![](https://camo.githubusercontent.com/79953b2d32af76f8c2a123009aa24524ef338b9c1b77d029264a4658d063edc8/68747470733a2f2f692e696d6775722e636f6d2f39716e575530712e706e67) bạn sẽ nhận thấy có khả năng cây sẽ không bỏ thức ăn. Bạn có thể sử dụng liềm sắt ![](https://camo.githubusercontent.com/1b776279d675bd9f941c7503239f4d598f1117f243e986d9e4ce93a16fc85c10/68747470733a2f2f692e696d6775722e636f6d2f315a6a676f4a482e706e67) sẽ có cơ hội rơi nhiều thức ăn hơn.
 
 
 ## **NHÂN GIỐNG**

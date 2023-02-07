@@ -1,9 +1,9 @@
-### **Elite Survival WIKI**
+### **# Elite Survival WIKI**
 
 
 ***
 
-  * [CƠ CHẾ](https://github.com/skypixel-development/SurvivalPlus/wiki/Mechanics)
+  * [CƠ CHẾ](https://github.com/vpttyn/EliteSurvival/wiki/C%C6%A1-Ch%E1%BA%BF-M%E1%BB%9Bi)
   * [Tools](https://github.com/skypixel-development/SurvivalPlus/wiki/Tools)
     * [Hatchet](https://github.com/skypixel-development/SurvivalPlus/wiki/Tools#hatchet-)
     * [Mattock](https://github.com/skypixel-development/SurvivalPlus/wiki/Tools#mattock-)
